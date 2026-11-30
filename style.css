@@ -1,0 +1,26 @@
+body {
+  background-color: #FFF4F2;
+  font-family: times-roman, times-roman;
+}
+
+h1 {
+  color: #3A1F04;
+  text-align: center;
+}
+
+h2 {
+  color: #002D04;
+}
+
+.intro {
+  margin: 20px; /* To properly align this section with the content below, they need to have the same margin */
+}
+
+.box-model {
+  background-color: white;
+  width: 40%;
+  border: 5px dashed brown;
+  padding: 40px;
+  margin: 10px;
+}
+
