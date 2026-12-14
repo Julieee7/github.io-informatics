@@ -1,26 +1,59 @@
-body {
-  background-color: #FFF4F2;
-  font-family: times-roman, times-roman;
-}
 
-h1 {
-  color: #3A1F04;
-  text-align: center;
-}
+body {background-color: #FFF4F2;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #3A1F04;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px;
+    line-height: 1.7;}
 
-h2 {
-  color: #002D04;
-}
+h1 {color: #3A1F04;
+    text-align: center;
+    font-size: 36px;}
 
-.intro {
-  margin: 20px; /* To properly align this section with the content below, they need to have the same margin */
-}
+h2 {color: #002D04;}
 
-.box-model {
-  background-color: white;
-  width: 40%;
-  border: 5px dashed brown;
-  padding: 40px;
-  margin: 10px;
-}
+h3 {color: #3A1F04;}
 
+nav {text-align: center;
+    background-color: #F2DFDA;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 30px;}
+
+nav a {color: #3A1F04;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 0 15px;}
+
+a {color: #805447;}
+
+a:hover {text-decoration: underline;}
+
+.project {background-color: white;
+    padding: 25px;
+    margin: 25px 0;
+    border: 1px solid #E8D5CF;
+    border-radius: 12px;}
+
+img {max-width: 100%;
+    height: auto;
+    border-radius: 6px;}
+
+.project img {display: block;
+    width: 100%;
+    margin: 20px auto;}
+
+iframe {display: block;
+    max-width: 100%;
+    border: 1px solid #E8D5CF;
+    border-radius: 6px;
+    margin: 20px auto;}
+
+.intro {margin: 20px 0;}
+
+.box-model {background-color: white;
+    border: 2px solid #C5A89D;
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 8px;}
